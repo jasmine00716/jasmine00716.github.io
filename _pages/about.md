@@ -14,7 +14,7 @@ I am a medical AI researcher working at the intersection of **multimodal learnin
 
 I received my M.S. in Computer Engineering from **Korea University**, where I worked with Prof. Jin Tae Kwak on deep learning for acute ischemic stroke imaging, after earning a B.S. in Computer Science from **Dongduk Women's University**. My graduate research led to **3D-MoReT**, a lightweight 3D CNN–Transformer model that generates multiphase collateral maps from 4D MR perfusion imaging.
 
-From September 2024 to June 2026, I worked at **DeepClue Inc.**, where I led the Engineering & Manufacturing Team. I translated collateral-imaging research into MRI and CT software as a medical device, covering clinical requirements, system architecture, implementation, verification, regulatory documentation, and hospital deployment.
+From September 2024 to June 2026, I worked at **DeepClue Inc.**, where I led the Engineering & Production Team. I translated collateral-imaging research into MRI and CT software as a medical device, covering clinical requirements, system architecture, implementation, verification, regulatory documentation, and hospital deployment.
 
 Research Interests
 ======

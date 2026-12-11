@@ -61,7 +61,7 @@ Industry Experience
 
 ### DeepClue Inc., Seoul, Republic of Korea
 
-*Team Leader, Engineering & Manufacturing Team, Sep. 2024 – Jun. 2026*
+*Team Leader, Engineering & Production Team, Sep. 2024 – Jun. 2026*
 
 - Led the translation of collateral-imaging research into DeepClue-Precise MRI/CT software as a medical device (SaMD), coordinating clinical requirements, system architecture, implementation, verification, regulatory documentation, and team operations.
 - Developed the MRI application and image-processing pipeline end to end, including DICOM preprocessing, image analysis, GUI, output generation, and testing.

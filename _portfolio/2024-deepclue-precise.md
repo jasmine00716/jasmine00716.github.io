@@ -5,7 +5,7 @@ permalink: /portfolio/deepclue-precise/
 date: 2024-09-02
 period: "2024–2026"
 venue: "DeepClue Inc."
-role: "Team Leader · Engineering & Manufacturing"
+role: "Team Leader · Engineering & Production"
 summary: "Translated collateral-imaging research into MRI and CT software as a medical device for stroke-image analysis."
 highlight: "Built the MRI application and image-processing pipeline end to end and designed the reusable application framework adopted by the CT product."
 technologies:

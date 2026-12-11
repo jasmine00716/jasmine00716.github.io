@@ -10,4 +10,4 @@ header:
   teaser: /images/timeline/deepclue_logo.png
 ---
 
-I joined DeepClue Inc. as a researcher in September 2024. I worked on MRI and CT collateral maps, clinical evaluation, and medical-device software development, and later led the Engineering & Manufacturing Team.
+I joined DeepClue Inc. as a researcher in September 2024. I worked on MRI and CT collateral maps, clinical evaluation, and medical-device software development, and later led the Engineering & Production Team.
